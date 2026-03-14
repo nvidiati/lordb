@@ -1,0 +1,4 @@
+codigo_producto,nombre_producto,precio_producto,stock,id_categoria,ubicacion,msrp,xmayor,tienda,total,size
+1000000000001,ARTICULO DE EJEMPO NUMERO 1,799,1,1,A15,1250,350,1,2,S
+1000000000002,ARTICULO DE EJEMPO NUMERO 2,899,2,2,A01,3125,400,1,3,M
+1000000000003,ARTICULO DE EJEMPO NUMERO 3,800,3,4,A51,2000,350,1,4,L
